@@ -27,6 +27,13 @@
   def remember
     self.remember_token = User.new_token
     update_attribute(:remember_digest, User.digest(remember_token))
+    remember_digest
+  end
+
+  # Возвращает токен сессии для предотвращения перехвата сессии.
+  # Для удобства повторно используется дайджест запоминания.
+  def session_token
+    remember_digest || remember
   end
 
   # Возвращает true, если данный токен соответствует дайджесту.

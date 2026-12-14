@@ -1,4 +1,4 @@
-﻿source "https://rubygems.org"
+source "https://rubygems.org"
 
 gem "rails", "~> 7.2.3"
 
@@ -22,7 +22,7 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "bootsnap", require: false
 
 group :development, :test do
-  gem "debug", "1.5.0", platforms: %i[ mri mingw x64_mingw ]
+  gem "debug", "1.11.2", platforms: %i[ mri mingw x64_mingw ]
 end
 
 group :development do

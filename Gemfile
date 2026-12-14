@@ -1,4 +1,4 @@
-﻿source "https://rubygems.org"
+source "https://rubygems.org"
 
 gem "rails", "~> 7.2.3"
 
@@ -41,5 +41,5 @@ group :test do
 end
 
 group :production do
-  gem "pg", "1.3.5"
+  gem "pg", "1.7.1"
 end

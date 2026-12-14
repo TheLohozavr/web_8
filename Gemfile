@@ -1,4 +1,4 @@
-﻿source "https://rubygems.org"
+source "https://rubygems.org"
 
 gem "rails", "~> 7.2.3"
 
@@ -31,7 +31,7 @@ end
 
 group :test do
   gem "capybara", "3.37.1"
-  gem "selenium-webdriver", "4.2.0"
+  gem "selenium-webdriver", "4.55.0"
   gem "webdrivers", "5.0.0"
   gem "rails-controller-testing", "1.0.5"
   gem "minitest", ">= 5.21.1"

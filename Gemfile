@@ -1,6 +1,6 @@
-﻿source "https://rubygems.org"
+source "https://rubygems.org"
 
-gem "rails", "~> 7.2.3"
+gem "rails", "~> 8.1.4"
 
 gem "bootstrap-sass", "3.4.1"
 gem "sassc-rails", "2.1.2"
